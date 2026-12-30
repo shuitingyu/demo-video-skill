@@ -1,0 +1,97 @@
+{
+  "title": "示例模块能力讲解",
+  "subtitle": "基于真实页面与业务数据录制",
+  "output_basename": "example-demo",
+  "environment": "app.example.com",
+  "brand_color": "#6864FF",
+  "voice_preset": "serena-sweet-default",
+  "speed": 1.25,
+  "pronunciation_overrides": [
+    ["demo_remark", "demo remark"]
+  ],
+  "cards": {
+    "title": {
+      "type": "title",
+      "title": "示例模块能力讲解",
+      "subtitle": "线上能力全景 · 实操演示",
+      "tags": ["核心入口", "实时查询", "草稿回填"],
+      "footer": "基于线上生产环境（app.example.com）录制"
+    },
+    "ch_1": {
+      "type": "chapter",
+      "no": "第一部分",
+      "title": "核心功能实操",
+      "subtitle": "入口唤起 · 实时查询 · 结果核验"
+    },
+    "closing": {
+      "type": "closing",
+      "heading": "核心总结",
+      "subheading": "欢迎在线上环境直接体验",
+      "items": [
+        { "title": "结论可核验", "desc": "关键结论均绑定精确来源出处，支持一键定位原配置" },
+        { "title": "操作零越权", "desc": "所有写操作仅回填草稿，经人工审核后再保存" }
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "label": "0 开场",
+      "title": "能力全景概览",
+      "scenes": [
+        {
+          "kind": "card",
+          "src": "title",
+          "say": "大家好，今天带大家快速体验示例模块的核心能力。",
+          "op": "片头卡"
+        }
+      ]
+    },
+    {
+      "label": "1 核心实操",
+      "title": "入口与查询演示",
+      "scenes": [
+        {
+          "kind": "card",
+          "src": "ch_1",
+          "say": "先看第一部分：核心功能实操。",
+          "op": "章节卡"
+        },
+        {
+          "kind": "shot",
+          "src": "01_entry",
+          "view": "full",
+          "hl": ["trigger_btn"],
+          "click": "trigger_btn",
+          "say": "在页面右下角点击入口按钮，即可直接展开侧栏开始使用。",
+          "op": "高亮并点击入口按钮"
+        }
+      ]
+    },
+    {
+      "label": "2 总结",
+      "title": "核心原则回顾",
+      "scenes": [
+        {
+          "kind": "card",
+          "src": "closing",
+          "step": 0,
+          "say": "以上就是本次核心能力演示，欢迎大家在线上环境直接体验。",
+          "op": "总结卡"
+        }
+      ]
+    }
+  ],
+  "report_sections": [
+    {
+      "title": "01 · 核心入口与实操",
+      "desc": "展示入口位置与展开后的实时交互效果。",
+      "shots": ["01_entry"]
+    }
+  ],
+  "role_paths": [
+    { "role": "快速浏览", "path": "00:00 开场 → 核心实操 → 总结" }
+  ],
+  "lookup_questions": [
+    { "category": "核心实操", "question": "功能入口在哪里打开", "shot": "01_entry" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "default": "serena-sweet-default",
+  "presets": {
+    "serena-sweet-default": {
+      "description": "甜美温柔、亲切自然的女生讲解音色（默认标准版）",
+      "engine": "qwen3-tts-mlx",
+      "model_dir": "~/.cache/demo-video-runtime/qwen3-tts-custom",
+      "speaker": "Serena",
+      "language": "Chinese",
+      "instruct": "用标准普通话，甜美温柔、亲切自然的女生声音讲解。声调标准、咬字清晰圆润、语速平稳流畅，带微笑感和真实交流感，停顿自然不要生硬。英文词按标准英语原音清晰读出。",
+      "temperature": 0.30,
+      "speed": 1.25,
+      "batch_max_chars": 240,
+      "batch_max_scenes": 6,
+      "f0_tolerance": 0.10,
+      "f0_cache_tolerance": 0.13,
+      "cache_tag": "cont-v2-en-fixed"
+    },
+    "serena-calm-doc": {
+      "description": "沉稳清晰、略微克制的技术文档讲解音色",
+      "engine": "qwen3-tts-mlx",
+      "model_dir": "~/.cache/demo-video-runtime/qwen3-tts-custom",
+      "speaker": "Serena",
+      "language": "Chinese",
+      "instruct": "用标准普通话，清晰克制、专业自然的女生声音讲解技术方案，语速稳定，停顿清晰，英文术语按标准英语读出。",
+      "temperature": 0.28,
+      "speed": 1.25,
+      "batch_max_chars": 240,
+      "batch_max_scenes": 6,
+      "f0_tolerance": 0.10,
+      "f0_cache_tolerance": 0.13,
+      "cache_tag": "cont-v2-calm"
+    }
+  }
+}
